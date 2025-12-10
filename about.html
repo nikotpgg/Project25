@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>About Us</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav {
+        width: 100%;
+        background-color: #333;
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+      }
+      nav li.right {
+        margin-left: auto;
+      }
+      nav a {
+        color: white;
+        padding: 15px 22px;
+        text-decoration: none;
+        display: block;
+      }
+      nav a:hover {
+        background-color: #575757;
+      }
+
+      h1,
+      p {
+        text-align: center;
+        margin-top: 20px;
+      }
+
+      .about-images {
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(2, 300px);
+        gap: 50px;
+        justify-content: center;
+      }
+
+      .img-frame {
+        width: 300px;
+        height: 220px;
+        border-radius: 10px;
+        overflow: hidden;
+        border: 2px solid #ccc;
+        background-color: #eee;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .img-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="subscription.html">Subscription</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="right"><a href="signup.html">Sign Up</a></li>
+      </ul>
+    </nav>
+
+    <h1>About Us - Golden GYM</h1>
+    <p>
+      Golden GYM is built on a simple mission: deliver high-impact fitness
+      experiences that help people perform at their peak. Our environment is
+      designed for members who want more than a routine — they want results. We
+      combine modern equipment, structured training programs, and a
+      performance-driven culture to support every fitness level. Whether you’re
+      just starting out or leveling up, our team creates a clear path to
+      progress. Our coaches focus on efficiency, technique, and consistency. No
+      shortcuts, no gimmicks — just the right guidance at the right time. Golden
+      GYM is where accountability meets motivation.
+    </p>
+
+    <div class="about-images">
+      <div class="img-frame">
+        <img
+          src="gymdesign_render_Two_collumn_grid_cb1b5850-fa8e-4a7b-a2b3-190c2e45facd.webp"
+        />
+      </div>
+      <div class="img-frame"><img src="fitsix-4-bright_LIQo.webp" /></div>
+      <div class="img-frame"><img src="Colombo centre gym weights.jpg" /></div>
+      <div class="img-frame"><img src="download.webp" /></div>
+    </div>
+  </body>
+</html>
