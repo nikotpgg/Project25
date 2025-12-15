@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Subscription - Golden GYM</title>
+
+    <style>
+      body {
+        font-family: "Poppins", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+        text-align: center;
+      }
+
+      nav {
+        background-color: #222;
+        padding: 15px;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-size: 18px;
+        font-weight: 500;
+      }
+      nav a:hover {
+        color: #00b7ff;
+      }
+
+      h1 {
+        margin-top: 40px;
+        font-size: 36px;
+        font-weight: 600;
+      }
+
+      .courses-container {
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        margin: 50px 20px;
+        flex-wrap: wrap;
+      }
+
+      .course {
+        background-color: white;
+        width: 300px;
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+        text-align: center;
+      }
+
+      .course .img-frame {
+        width: 100%;
+        height: 180px;
+        background-color: #eee;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .course .img-frame img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+
+      .course h2 {
+        margin-bottom: 10px;
+        font-size: 24px;
+        font-weight: 600;
+      }
+
+      .course p {
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 10px;
+      }
+
+      .price {
+        font-weight: 600;
+        font-size: 20px;
+        margin-top: 15px;
+      }
+
+      .btn {
+        display: block;
+        margin: 20px auto 0 auto;
+        padding: 10px 20px;
+        background-color: #000;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      .btn:hover {
+        background-color: #333;
+      }
+
+      @media screen and (max-width: 700px) {
+        .courses-container {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="subscription.html">Subscription</a>
+      <a href="about.html">About Us</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+
+    <h1>Our Courses</h1>
+
+    <div class="courses-container">
+      
+      <div class="course">
+        <div class="img-frame">
+          <img
+            src="pngtree-a-fully-equipped-gym-with-dumbbells-weight-machines-and-cardio-equipment-image_16843660.jpg"
+            alt="Strength Training"
+          />
+        </div>
+        <h2>Strength Training</h2>
+        <p>
+          Build muscle, increase endurance, and improve overall strength with
+          guided workouts.
+        </p>
+        <p>
+          Includes: Access to gym equipment, weekly personal training session.
+        </p>
+        <p class="price">$49/month</p>
+        <button class="btn">Join Now</button>
+      </div>
+
+      <div class="course">
+        <div class="img-frame">
+          <img src="HOME_GYM_-_CATEGORY-min.webp" alt="Cardio & Fitness" />
+        </div>
+        <h2>Cardio & Fitness</h2>
+        <p>
+          Boost your stamina, burn fat, and improve heart health with our
+          high-energy cardio programs.
+        </p>
+        <p>
+          Includes: Group classes, diet guidance, and tracking progress tools.
+        </p>
+        <p class="price">$39/month</p>
+        <button class="btn">Join Now</button>
+      </div>
+    </div>
+  </body>
+</html>
